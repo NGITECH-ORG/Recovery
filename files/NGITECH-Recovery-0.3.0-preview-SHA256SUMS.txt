@@ -1,0 +1,2 @@
+5fc5f838887769b1d48825d4e42ef8410bfe2d04d6f6c89d8a354226a6992c5c  NGITECH-Recovery-0.3.0-preview-github-docs.zip
+a95e1a0af327ee440a69d671c681836f2f0c123384b3cf62b721deddbd59c92b  NGITECH-Recovery-0.3.0-preview-build.zip
