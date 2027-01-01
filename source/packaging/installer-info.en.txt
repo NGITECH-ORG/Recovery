@@ -1,0 +1,9 @@
+NGITECH Recovery — preview
+
+Before installing or updating, close every running NGITECH Recovery operation safely.
+
+Install on a healthy Windows system only. The installer places the program in your current user account's LocalAppData Programs folder. Never install on a volume whose files you are trying to recover; use an independent healthy machine when possible.
+
+Installation does not scan or repair disks. To access raw volumes, the application may need to be started explicitly as administrator. Recovered files and reports must be saved onto independent healthy storage, not the source.
+
+This preview is not a verified production-grade recovery solution. Test with the included synthetic image or a disposable copy before handling valuable data. Consult the supplied user guide and limitations.

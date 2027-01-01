@@ -1,0 +1,9 @@
+NGITECH Recovery — wersja testowa (preview)
+
+Przed instalacją lub aktualizacją bezpiecznie zakończ wszystkie operacje uruchomione w NGITECH Recovery.
+
+Instaluj tylko na sprawnym systemie Windows. Instalator umieszcza program w katalogu Programs w profilu bieżącego użytkownika (LocalAppData). Nigdy nie instaluj na woluminie, z którego odzyskujesz dane; jeśli to możliwe, użyj niezależnego, sprawnego komputera.
+
+Instalacja nie analizuje ani nie naprawia dysków. Dostęp do surowych woluminów może wymagać jawnego uruchomienia aplikacji jako administrator. Pliki odzyskane i raporty zapisuj na niezależnym, sprawnym nośniku, a nie na źródle.
+
+Jest to wersja testowa, a nie zweryfikowane narzędzie do odzyskiwania produkcyjnego. Sprawdź działanie na dołączonym obrazie syntetycznym albo kopii testowej, zanim użyjesz programu do wartościowych danych. Zapoznaj się z instrukcją i ograniczeniami.
